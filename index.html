@@ -1,163 +1,519 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="description" content="Obazee Lordley - Frontend Developer & UI/UX Designer. I create beautiful, responsive web experiences with clean code and innovative design solutions.">
+    <meta name="keywords" content="frontend developer, UI/UX designer, web design, web development">
+    <title>Obazee Lordley - Frontend Developer & UI/UX Designer</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <h1 class="logo">My Portfolio</h1>
-                <ul class="nav-links">
+
+    <header class="header">
+        <a href="#" class="logo"><i class="bx bxs-briefcase"></i> Lordley</a>
+
+        <nav class="navbar">
+            <a href="#home" class="nav-link active" style="--i:1;">Home</a>
+            <a href="#about" class="nav-link" style="--i:2;">About</a>
+            <a href="#services" class="nav-link" style="--i:3;">Services</a>
+            <a href="#skills" class="nav-link" style="--i:4;">Skills</a>
+            <a href="#portfolio" class="nav-link" style="--i:5;">Portfolio</a>
+            <a href="#testimonials" class="nav-link" style="--i:6;">Testimonials</a>
+            <a href="#contact" class="nav-link" style="--i:7;">Contact</a>
+        </nav>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Welcome to my digital space</h3>
+            <h1>Obazee Lordley</h1>
+            <h3><span class="multiple-text"></span></h3>
+            <p>Crafting beautiful, responsive digital experiences that blend cutting-edge design with robust frontend development. I specialize in creating user-centric interfaces that perform flawlessly across all devices.</p>
+            
+            <div class="home-stats">
+                <div class="stat-box">
+                    <h4>20+</h4>
+                    <p>Projects</p>
+                </div>
+                <div class="stat-box">
+                    <h4>15+</h4>
+                    <p>Clients</p>
+                </div>
+                <div class="stat-box">
+                    <h4>2+</h4>
+                    <p>Years</p>
+                </div>
+            </div>
+
+            <div class="social-media">
+                <a href="https://www.instagram.com/l__barz?igsh=N2drajQzYzA0OTdq" style="--i:7;" target="_blank" title="Instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="https://x.com/CR7ShadowX" style="--i:8;" target="_blank" title="Twitter"><i class="bx bxl-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/lordley-obazee-48176833a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" style="--i:9;" target="_blank" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://www.tiktok.com/@lbarz_hoops?_r=1&_t=ZS-93drpXTnq3Y" style="--i:10;" target="_blank" title="TikTok"><i class="bx bxl-tiktok"></i></a>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="Lordley 2.pdf" download class="btn btn-secondary"><i class="bx bxs-download"></i> Download CV</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-wrapper">
+                <img src="WhatsApp Image 2026-03-30 at 2.04.36 PM.jpeg" alt="Obazee Lordley - Frontend Developer & UI/UX Designer">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer & UI/UX Designer</h3>
+            <p>I'm a passionate and dedicated frontend developer with a strategic eye for design. With over 2 years of professional experience, I've had the privilege of working with diverse clients across various industries. My expertise spans HTML5, CSS3, JavaScript, and modern frameworks, allowing me to deliver cutting-edge solutions that exceed expectations.</p>
+            
+            <div class="about-details">
+                <div class="detail-item">
+                    <h4><i class="bx bx-check-circle"></i> Problem Solving</h4>
+                    <p>I approach every project systematically, identifying challenges and implementing elegant solutions.</p>
+                </div>
+                <div class="detail-item">
+                    <h4><i class="bx bx-check-circle"></i> User-Centric Design</h4>
+                    <p>Every interface I create prioritizes user experience and accessibility standards.</p>
+                </div>
+                <div class="detail-item">
+                    <h4><i class="bx bx-check-circle"></i> Continuous Learning</h4>
+                    <p>I stay updated with the latest technologies and design trends in the industry.</p>
+                </div>
+                <div class="detail-item">
+                    <h4><i class="bx bx-check-circle"></i> Team Collaboration</h4>
+                    <p>I thrive in collaborative environments, communicating effectively with designers and stakeholders.</p>
+                </div>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+        </div>
+        <div class="about-img">
+            <img src="WhatsApp Image 2026-03-30 at 2.04.36 PM.jpeg" alt="Obazee Lordley">
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+        <div class="services-container">
+            <div class="service-card">
+                <i class="bx bxs-brush"></i>
+                <h4>Web Design</h4>
+                <p>Creating visually stunning and responsive websites that leave lasting impressions and drive user engagement.</p>
+            </div>
+            <div class="service-card">
+                <i class="bx bx-code-alt"></i>
+                <h4>Frontend Development</h4>
+                <p>Building high-performance, scalable web applications using modern JavaScript frameworks and best practices.</p>
+            </div>
+            <div class="service-card">
+                <i class="bx bxs-palette"></i>
+                <h4>UI/UX Design</h4>
+                <p>Designing intuitive user interfaces with seamless user experiences based on research and testing.</p>
+            </div>
+            <div class="service-card">
+                <i class="bx bxs-mobile"></i>
+                <h4>Responsive Design</h4>
+                <p>Ensuring your website looks and functions perfectly on all devices, from mobile to desktop.</p>
+            </div>
+            <div class="service-card">
+                <i class="bx bxs-heart"></i>
+                <h4>Website Optimization</h4>
+                <p>Improving website performance, speed, and SEO to ensure maximum visibility and user satisfaction.</p>
+            </div>
+            <div class="service-card">
+                <i class="bx bxs-conversation"></i>
+                <h4>Consultation</h4>
+                <p>Providing expert advice on digital strategy, technology selection, and project execution.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skills-box">
+                <h3><i class="bx bx-code"></i> Frontend Development</h3>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>HTML5</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>CSS3 & SCSS</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>JavaScript (ES6+)</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>React & Vue</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Responsive Design</span>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 92%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <h3><i class="bx bxs-palette"></i> UI/UX Design</h3>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Figma</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Adobe XD</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Photoshop</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Wireframing & Prototyping</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 88%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>User Research & Testing</span>
+                        <span class="skill-percent">82%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 82%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <h3><i class="bx bxs-wrench"></i> Tools & Technologies</h3>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Git & GitHub</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 88%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Webpack & Build Tools</span>
+                        <span class="skill-percent">78%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 78%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>REST APIs Integration</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>SEO Optimization</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>Web Performance</span>
+                        <span class="skill-percent">83%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 83%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Featured <span>Projects</span></h2>
+        
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Design</button>
+            <button class="filter-btn" data-filter="ui">UI/UX</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+        </div>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box" data-category="web">
+                <img src="Frame 292.png" alt="E-Commerce Website Design">
+                <div class="portfolio-layer">
+                    <h4>E-Commerce Platform</h4>
+                    <p>Modern responsive e-commerce site with seamless checkout experience</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-category="ui">
+                <img src="Frame 803.png" alt="Mobile App Design">
+                <div class="portfolio-layer">
+                    <h4>Mobile App UI/UX</h4>
+                    <p>User-centered mobile app design with comprehensive design system</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-category="frontend">
+                <img src="Frame 799.png" alt="Corporate Website">
+                <div class="portfolio-layer">
+                    <h4>Corporate Website</h4>
+                    <p>Professional corporate site with dynamic interactions and animations</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-category="web">
+                <img src="Frame 803.png" alt="SaaS Dashboard">
+                <div class="portfolio-layer">
+                    <h4>SaaS Dashboard Design</h4>
+                    <p>Complex dashboard with data visualization and user management</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-category="ui">
+                <img src="Frame 802.png" alt="Food Delivery App">
+                <div class="portfolio-layer">
+                    <h4>Food Delivery App UI</h4>
+                    <p>Intuitive mobile app interface for food ordering and delivery tracking</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-category="frontend">
+                <img src="Frame 804.png" alt="Portfolio Website">
+                <div class="portfolio-layer">
+                    <h4>Creative Portfolio Site</h4>
+                    <p>Showcasing creative work with smooth animations and transitions</p>
+                    <div class="portfolio-links">
+                        <a href="#" target="_blank" title="Live Preview"><i class="bx bx-link-external"></i></a>
+                        <a href="#" target="_blank" title="View Details"><i class="bx bx-info-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="heading">Client <span>Testimonials</span></h2>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                </div>
+                <p>"Obazee delivered an outstanding website that exceeded our expectations. His attention to detail and user-centric approach transformed our online presence."</p>
+                <div class="client-info">
+                    <h4>Sarah Johnson</h4>
+                    <span>CEO, Tech Innovations</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                </div>
+                <p>"Working with Obazee was a game-changer. His expertise in UI/UX design and frontend development ensured our project was completed on time and to perfection."</p>
+                <div class="client-info">
+                    <h4>Michael Chen</h4>
+                    <span>Product Manager, Digital Solutions</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                </div>
+                <p>"Professional, creative, and reliable. Obazee's communication skills and problem-solving abilities made our collaboration seamless and productive."</p>
+                <div class="client-info">
+                    <h4>Jessica Martinez</h4>
+                    <span>Founder, Creative Agency</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Get In <span>Touch</span></h2>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-box">
+                    <i class="bx bxs-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>obazeelordley@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="bx bxs-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+2348135991894</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="bx bxs-map"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Lagos, Nigeria</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Obazee Lordley</h4>
+                <p>Frontend Developer & UI/UX Designer crafting beautiful digital experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Welcome to My Portfolio</h1>
-                <p>Full Stack Developer | Creative Problem Solver</p>
-                <div class="cta-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/l__barz" target="_blank"><i class="bx bxl-instagram"></i></a>
+                    <a href="https://x.com/CR7ShadowX" target="_blank"><i class="bx bxl-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/lordley-obazee" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                    <a href="https://www.tiktok.com/@lbarz_hoops" target="_blank"><i class="bx bxl-tiktok"></i></a>
                 </div>
             </div>
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>I'm a passionate developer with expertise in building web applications. I love creating elegant solutions to complex problems and continuously learning new technologies.</p>
-                <p>With a strong foundation in web development, I specialize in creating responsive, user-friendly interfaces and robust backend systems.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Project One</h3>
-                    <p>A modern web application built with HTML, CSS, and JavaScript. Features responsive design and smooth user interactions.</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Project Two</h3>
-                    <p>Full stack application with database integration. Demonstrates backend development skills and data management capabilities.</p>
-                    <div class="project-tags">
-                        <span class="tag">Node.js</span>
-                        <span class="tag">Express</span>
-                        <span class="tag">MongoDB</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <h3>Project Three</h3>
-                    <p>Responsive mobile-first application. Optimized for all devices with excellent performance and accessibility standards.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Responsive</span>
-                        <span class="tag">Mobile</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <h3>Frontend</h3>
-                    <ul>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>React</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Backend</h3>
-                    <ul>
-                        <li>Node.js</li>
-                        <li>Express</li>
-                        <li>Python</li>
-                        <li>RESTful APIs</li>
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Tools & Databases</h3>
-                    <ul>
-                        <li>Git</li>
-                        <li>MongoDB</li>
-                        <li>PostgreSQL</li>
-                        <li>Docker</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>I'd love to hear from you! Feel free to reach out for collaborations or just a friendly hello.</p>
-            <div class="contact-links">
-                <a href="https://github.com/lbarz10" class="contact-link" target="_blank">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <a href="https://linkedin.com" class="contact-link" target="_blank">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="mailto:your.email@example.com" class="contact-link">
-                    <i class="fas fa-envelope"></i> Email
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Obazee Lordley. All rights reserved. | Designed & Developed with <i class="bx bxs-heart"></i> by Obazee</p>
         </div>
     </footer>
 
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
